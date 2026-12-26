@@ -1,7 +1,7 @@
 package netology;
 
-import org.testng.annotations.Test;
-import org.testng.Assert;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
 public class CashbackHackServiceTest {
 
@@ -11,7 +11,7 @@ public class CashbackHackServiceTest {
 
         int actual = service.remain(1000);
 
-        Assert.assertEquals(actual, 0);
+        assertEquals(actual, 0);
     }
     @Test
     public void shouldReturnRemainingAmountWhenAmountIsLessThanOneThousand() {
@@ -19,7 +19,7 @@ public class CashbackHackServiceTest {
 
         int actual = service.remain(500);
 
-        Assert.assertEquals(actual, 500);
+        assertEquals(actual, 500);
     }
     @Test
     public void shouldReturnRemainingAmountWhenAmountIsMoreThanOneThousand() {
@@ -27,6 +27,6 @@ public class CashbackHackServiceTest {
 
         int actual = service.remain(1500);
 
-        Assert.assertEquals(actual, 500);
+        assertEquals(actual, 500);
     }
 }
